@@ -214,6 +214,16 @@ img { display: block; width: 100%; height: auto; }
 .gallery figcaption strong { display: block; margin-bottom: .2rem; color: var(--ink); }
 .gallery-section { margin-top: 2rem; }
 .gallery-section h2 { font: 650 clamp(1.3rem, 2.6vw, 1.8rem)/1.25 var(--display); }
+.panel[data-panel="enabot-project"] .gallery {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.35rem, 1.7vw, .85rem);
+  margin-top: .8rem;
+}
+.panel[data-panel="enabot-project"] .gallery figure { min-width: 0; padding: clamp(.2rem, .8vw, .5rem); }
+.panel[data-panel="enabot-project"] .gallery img {
+  height: auto; aspect-ratio: 5 / 4; background: white; cursor: zoom-in;
+}
+.panel[data-panel="enabot-project"] .gallery figcaption { margin: .3rem 0 0; text-align: center; }
 .panel[data-panel="workbench"] .panel-body { width: min(100%, 62rem); }
 .panel[data-panel="workbench"] .gallery { grid-template-columns: 1fr; gap: 1.25rem; }
 .panel[data-panel="workbench"] .gallery img { width: 100%; height: auto; aspect-ratio: auto 2048 / 1525; cursor: zoom-in; }
